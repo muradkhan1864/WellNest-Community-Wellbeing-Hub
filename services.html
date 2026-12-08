@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore mental health, physical activity and family support services at WellNest.">
+    <title>Our Services | WellNest</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <section class="container navigation">
+
+            <a href="index.html" class="logo" aria-label="WellNest Home">
+                <span class="logo-symbol" aria-hidden="true">✿</span>
+                Well<span>Nest</span>
+            </a>
+
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-controls="main-navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="main-navigation" aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html" aria-current="page">Services</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="contact.html" class="header-button">
+                ♡ Get Support
+            </a>
+        </section>
+    </header>
+
+    <main>
+
+        <!-- SERVICES HERO -->
+        <section class="services-hero">
+            <section class="container services-hero-layout">
+
+                <section>
+                    <p class="hero-label">SUPPORT FOR EVERYONE</p>
+
+                    <h1>Find the Support <span>You Need.</span></h1>
+
+                    <p>
+                        Explore wellbeing services, discover activities
+                        and find opportunities to feel healthier,
+                        happier and more connected.
+                    </p>
+
+                    <a href="#service-directory" class="btn btn-coral">
+                        Explore Services ↓
+                    </a>
+                </section>
+
+                <section class="services-hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1527525443983-6e60c75fff46?auto=format&fit=crop&w=1000&q=85"
+                        alt="Friends connecting and supporting each other outdoors"
+                    >
+                </section>
+
+            </section>
+        </section>
+
+        <!-- SERVICE DIRECTORY -->
+        <section class="directory-section" id="service-directory">
+            <section class="container">
+
+                <section class="section-heading">
+                    <p class="eyebrow">EXPLORE WELLNEST</p>
+                    <h2>Our Wellbeing Services</h2>
+                    <p>Search and discover services that match your needs.</p>
+                </section>
+
+                <!-- SEARCH AND FILTERS -->
+                <section class="directory-controls">
+
+                    <label for="service-search">Search for a service</label>
+
+                    <input
+                        type="search"
+                        id="service-search"
+                        placeholder="Search services, activities or support..."
+                    >
+
+                    <section class="filter-buttons"
+                         role="group"
+                         aria-label="Filter services by category">
+
+                        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">
+                            All Services
+                        </button>
+
+                        <button type="button" class="filter-btn" data-filter="mental" aria-pressed="false">
+                            Mental Health
+                        </button>
+
+                        <button type="button" class="filter-btn" data-filter="physical" aria-pressed="false">
+                            Physical Activity
+                        </button>
+
+                        <button type="button" class="filter-btn" data-filter="family" aria-pressed="false">
+                            Family Support
+                        </button>
+
+                    </section>
+
+                    <p id="service-results" role="status" aria-live="polite"></p>
+
+                </section>
+
+                <!-- SERVICE CARDS -->
+                <section class="directory-grid">
+
+                    <article class="directory-card" data-category="mental" id="mental-health">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=800&q=85"
+                            alt="A welcoming space for emotional wellbeing and conversation"
+                            loading="lazy"
+                        >
+
+                        <section class="directory-card-content">
+                            <span class="category-label mental-label">MENTAL HEALTH</span>
+
+                            <h3>Emotional Wellbeing Support</h3>
+
+                            <p>
+                                Discover supportive conversations,
+                                wellbeing resources and opportunities
+                                to improve emotional health.
+                            </p>
+
+                            <a href="contact.html">Find Out More →</a>
+                        </section>
+                    </article>
+
+                    <article class="directory-card" data-category="mental">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=85"
+                            alt="Person enjoying a peaceful outdoor environment"
+                            loading="lazy"
+                        >
+
+                        <section class="directory-card-content">
+                            <span class="category-label mental-label">MENTAL HEALTH</span>
+
+                            <h3>Mindfulness & Relaxation</h3>
+
+                            <p>
+                                Explore guided mindfulness,
+                                relaxation techniques and
+                                stress-management activities.
+                            </p>
+
+                            <a href="events.html">Explore Activities →</a>
+                        </section>
+                    </article>
+
+                    <article class="directory-card" data-category="physical" id="physical-activity">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=85"
+                            alt="Participants practising yoga and physical wellbeing"
+                            loading="lazy"
+                        >
+
+                        <section class="directory-card-content">
+                            <span class="category-label physical-label">PHYSICAL ACTIVITY</span>
+
+                            <h3>Community Yoga Sessions</h3>
+
+                            <p>
+                                Enjoy gentle movement, improve
+                                flexibility and connect with others
+                                in a welcoming environment.
+                            </p>
+
+                            <a href="booking.html">Book an Activity →</a>
+                        </section>
+                    </article>
+
+                    <article class="directory-card" data-category="physical">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=85"
+                            alt="People running and exercising outdoors"
+                            loading="lazy"
+                        >
+
+                        <section class="directory-card-content">
+                            <span class="category-label physical-label">PHYSICAL ACTIVITY</span>
+
+                            <h3>Walking & Fitness Groups</h3>
+
+                            <p>
+                                Build healthy habits through
+                                community walks, beginner fitness
+                                and enjoyable group activities.
+                            </p>
+
+                            <a href="events.html">View Activities →</a>
+                        </section>
+                    </article>
+
+                    <article class="directory-card" data-category="family" id="family-support">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=85"
+                            alt="Family spending quality time together"
+                            loading="lazy"
+                        >
+
+                        <section class="directory-card-content">
+                            <span class="category-label family-label">FAMILY SUPPORT</span>
+
+                            <h3>Parenting & Family Workshops</h3>
+
+                            <p>
+                                Explore practical guidance,
+                                family wellbeing activities
+                                and supportive community workshops.
+                            </p>
+
+                            <a href="events.html">Explore Workshops →</a>
+                        </section>
+                    </article>
+
+                    <article class="directory-card" data-category="family">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=85"
+                            alt="Friends and community members connecting outdoors"
+                            loading="lazy"
+                        >
+
+                        <section class="directory-card-content">
+                            <span class="category-label family-label">FAMILY SUPPORT</span>
+
+                            <h3>Family & Community Activities</h3>
+
+                            <p>
+                                Discover welcoming activities
+                                that help families build connections
+                                and enjoy time together.
+                            </p>
+
+                            <a href="community.html">Learn More →</a>
+                        </section>
+                    </article>
+
+                </section>
+
+                <p class="no-results" id="no-services" hidden>
+                    No services match your search. Try another keyword or category.
+                </p>
+
+            </section>
+        </section>
+
+        <!-- CONTACT BANNER -->
+        <section class="support-section">
+            <section class="container support-layout">
+
+                <section>
+                    <p class="support-label">WE'RE HERE FOR YOU</p>
+                    <h2>Not Sure Where to Start?</h2>
+                    <p>
+                        Contact WellNest for guidance on finding
+                        the right support and activities.
+                    </p>
+                </section>
+
+                <a href="contact.html" class="btn btn-coral">
+                    Contact Us →
+                </a>
+
+            </section>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <section class="container footer-grid">
+
+            <section class="footer-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-symbol" aria-hidden="true">✿</span>
+                    Well<span>Nest</span>
+                </a>
+
+                <p>Find support. Feel connected. Live well.</p>
+            </section>
+
+            <section class="footer-links">
+                <h3>Explore</h3>
+                <a href="services.html">Our Services</a>
+                <a href="events.html">Community Events</a>
+                <a href="booking.html">Book an Activity</a>
+            </section>
+
+            <section class="footer-links">
+                <h3>Information</h3>
+                <a href="community.html">Our Community</a>
+                <a href="contact.html">Contact Us</a>
+            </section>
+
+        </section>
+
+        <section class="container footer-bottom">
+            <p>© 2026 WellNest Community Wellbeing Hub.</p>
+            <p>Fictional website created for university coursework.</p>
+        </section>
+    </footer>
+
+</body>
+</html>

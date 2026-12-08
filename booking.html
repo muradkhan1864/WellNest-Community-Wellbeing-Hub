@@ -1,0 +1,504 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book a community wellbeing activity with WellNest.">
+
+    <title>Book an Activity | WellNest</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <section class="container navigation">
+
+            <a href="index.html" class="logo" aria-label="WellNest Home">
+                <span class="logo-symbol" aria-hidden="true">✿</span>
+                Well<span>Nest</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-controls="main-navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="main-navigation" aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="booking.html" aria-current="page">Booking</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="contact.html" class="header-button">
+                ♡ Get Support
+            </a>
+
+        </section>
+    </header>
+
+    <main>
+
+        <!-- BOOKING HERO -->
+        <section class="booking-page-hero">
+            <section class="container booking-hero-layout">
+
+                <section class="booking-hero-text">
+
+                    <p class="hero-label">YOUR WELLBEING JOURNEY</p>
+
+                    <h1>
+                        Make Time for
+                        <span>Your Wellbeing.</span>
+                    </h1>
+
+                    <p>
+                        Ready to try something new? Choose an activity,
+                        complete our simple booking form and take
+                        the next step towards feeling connected.
+                    </p>
+
+                    <a href="#booking-form-section" class="btn btn-coral">
+                        Book Your Place ↓
+                    </a>
+
+                </section>
+
+                <section class="booking-hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1100&q=85"
+                        alt="Friends enjoying time together outdoors"
+                    >
+                </section>
+
+            </section>
+        </section>
+
+        <!-- BOOKING INTRO -->
+        <section class="booking-intro">
+            <section class="container">
+
+                <section class="section-heading">
+                    <p class="eyebrow">SIMPLE & EASY</p>
+                    <h2>Book in Three Simple Steps</h2>
+                    <p>
+                        Our easy booking process helps you
+                        find and select your favourite activity.
+                    </p>
+                </section>
+
+                <section class="booking-steps">
+
+                    <section class="booking-step">
+                        <span class="semantic-visual booking-step-number">01</span>
+                        <h3>Choose an Activity</h3>
+                        <p>
+                            Select an event that matches
+                            your interests and wellbeing goals.
+                        </p>
+                    </section>
+
+                    <section class="booking-step">
+                        <span class="semantic-visual booking-step-number">02</span>
+                        <h3>Enter Your Details</h3>
+                        <p>
+                            Complete the short form with
+                            your contact information.
+                        </p>
+                    </section>
+
+                    <section class="booking-step">
+                        <span class="semantic-visual booking-step-number">03</span>
+                        <h3>Review Your Booking</h3>
+                        <p>
+                            Check your information and receive
+                            an on-screen booking confirmation.
+                        </p>
+                    </section>
+
+                </section>
+
+            </section>
+        </section>
+
+        <!-- BOOKING FORM -->
+        <section class="booking-form-section" id="booking-form-section">
+            <section class="container">
+
+                <section class="section-heading">
+                    <p class="eyebrow">RESERVE YOUR PLACE</p>
+                    <h2>Let's Get You Booked In</h2>
+                    <p>
+                        Fill in the details below to request
+                        your preferred activity booking.
+                    </p>
+                </section>
+
+                <section class="booking-layout">
+
+                    <!-- LEFT: FORM -->
+                    <section class="booking-form-card">
+
+                        <section class="booking-card-heading">
+                            <span class="booking-card-icon" aria-hidden="true">✿</span>
+                            <section>
+                                <h3>Your Booking Details</h3>
+                                <p>Fields marked * are required.</p>
+                            </section>
+                        </section>
+
+                        <form id="wellnest-booking-form">
+
+                            <!-- FULL NAME -->
+                            <section class="booking-field">
+                                <label for="booking-name">
+                                    Full Name <span aria-hidden="true">*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="booking-name"
+                                    name="fullName"
+                                    placeholder="Enter your full name"
+                                    autocomplete="name"
+                                    maxlength="80"
+                                    required
+                                >
+                            </section>
+
+                            <!-- EMAIL -->
+                            <section class="booking-field">
+                                <label for="booking-email">
+                                    Email Address <span aria-hidden="true">*</span>
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="booking-email"
+                                    name="email"
+                                    placeholder="example@email.com"
+                                    autocomplete="email"
+                                    required
+                                >
+                            </section>
+
+                            <!-- PHONE -->
+                            <section class="booking-field">
+                                <label for="booking-phone">
+                                    Phone Number
+                                    <span class="booking-optional">(Optional)</span>
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="booking-phone"
+                                    name="phone"
+                                    placeholder="Enter your phone number"
+                                    autocomplete="tel"
+                                >
+                            </section>
+
+                            <!-- EVENT -->
+                            <section class="booking-field">
+                                <label for="booking-event">
+                                    Select an Event <span aria-hidden="true">*</span>
+                                </label>
+
+                                <select
+                                    id="booking-event"
+                                    name="event"
+                                    required
+                                >
+                                    <option value="">Choose your event</option>
+
+                                    <option value="mindfulness-workshop">
+                                        Mindfulness & Relaxation Workshop
+                                    </option>
+
+                                    <option value="community-fitness">
+                                        Morning Community Fitness
+                                    </option>
+
+                                    <option value="family-fun">
+                                        Family Fun & Creative Activities
+                                    </option>
+
+                                    <option value="self-care">
+                                        Stress Management & Self-Care
+                                    </option>
+
+                                    <option value="walking-group">
+                                        Community Walking Group
+                                    </option>
+
+                                    <option value="connection-day">
+                                        Community Connection Day
+                                    </option>
+                                </select>
+                            </section>
+
+                            <!-- DATE -->
+                            <section class="booking-field">
+                                <label for="booking-date">
+                                    Preferred Booking Date
+                                    <span aria-hidden="true">*</span>
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="booking-date"
+                                    name="bookingDate"
+                                    required
+                                >
+                            </section>
+
+                            <!-- TIME -->
+                            <section class="booking-field">
+                                <label for="booking-time">
+                                    Preferred Booking Time
+                                    <span aria-hidden="true">*</span>
+                                </label>
+
+                                <input
+                                    type="time"
+                                    id="booking-time"
+                                    name="bookingTime"
+                                    required
+                                >
+
+                                <p
+                                    id="booking-availability"
+                                    role="status"
+                                    aria-live="polite"
+                                >
+                                    Select an event, date and time to check availability.
+                                </p>
+                            </section>
+
+                            <!-- ATTENDEES -->
+                            <section class="booking-field">
+                                <label for="booking-attendees">
+                                    Number of Attendees
+                                    <span aria-hidden="true">*</span>
+                                </label>
+
+                                <select
+                                    id="booking-attendees"
+                                    name="attendees"
+                                    required
+                                >
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5 People</option>
+                                </select>
+                            </section>
+
+                            <!-- CONSENT -->
+                            <section class="booking-consent">
+                                <input
+                                    type="checkbox"
+                                    id="booking-consent"
+                                    required
+                                >
+
+                                <label for="booking-consent">
+                                    I understand that WellNest is a fictional
+                                    university coursework project and this
+                                    booking is for demonstration purposes.
+                                </label>
+                            </section>
+
+                            <!-- BOOKING ERROR -->
+                            <p
+                                id="booking-error"
+                                role="alert"
+                                hidden
+                            ></p>
+
+                            <button
+                                type="submit"
+                                class="btn btn-coral booking-submit"
+                                id="booking-submit"
+                            >
+                                Confirm Booking →
+                            </button>
+
+                            <p class="booking-privacy">
+                                🔒 WellNest is a coursework demonstration.
+                                Test bookings are stored in a shared database.
+                                Please use sample personal details.
+                            </p>
+
+                        </form>
+
+                        <!-- CONFIRMATION -->
+                        <section
+                            class="booking-confirmation"
+                            id="booking-confirmation"
+                            role="status"
+                            aria-live="polite"
+                            hidden
+                        >
+                            <span class="semantic-visual booking-success-icon" aria-hidden="true">
+                                ✓
+                            </span>
+
+                            <h3>Booking Confirmation</h3>
+
+                            <p>
+                                Your test booking has been saved successfully
+                                to the WellNest demonstration database.
+                            </p>
+
+                            <section id="booking-confirmation-details"></section>
+
+                            <button
+                                type="button"
+                                class="btn btn-green"
+                                id="book-another"
+                            >
+                                Make Another Booking
+                            </button>
+                        </section>
+
+                    </section>
+
+                    <!-- RIGHT: BOOKING SUMMARY -->
+                    <aside class="booking-summary-card">
+
+                        <section class="booking-summary-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=85"
+                                alt="Relaxing yoga and wellbeing activity"
+                                loading="lazy"
+                            >
+                        </section>
+
+                        <section class="booking-summary-content">
+
+                            <p class="eyebrow">YOUR ACTIVITY</p>
+                            <h3>Booking Summary</h3>
+
+                            <p>
+                                Your selected event details will
+                                appear here automatically.
+                            </p>
+
+                            <section class="booking-summary-details">
+
+                                <section>
+                                    <span>Selected Event</span>
+                                    <strong id="summary-event">
+                                        Not selected yet
+                                    </strong>
+                                </section>
+
+                                <section>
+                                    <span>Preferred Date</span>
+                                    <strong id="summary-date">—</strong>
+                                </section>
+
+                                <section>
+                                    <span>Preferred Time</span>
+                                    <strong id="summary-time">—</strong>
+                                </section>
+
+                                <section>
+                                    <span>Location</span>
+                                    <strong id="summary-location">—</strong>
+                                </section>
+
+                                <section>
+                                    <span>Attendees</span>
+                                    <strong id="summary-attendees">1 Person</strong>
+                                </section>
+
+                            </section>
+
+                            <section class="booking-summary-note">
+                                ♡ Every small step towards wellbeing matters.
+                            </section>
+
+                        </section>
+
+                    </aside>
+
+                </section>
+
+            </section>
+        </section>
+
+        <!-- SUPPORT SECTION -->
+        <section class="support-section">
+            <section class="container support-layout">
+
+                <section>
+                    <p class="support-label">NEED SOME HELP?</p>
+                    <h2>We're Here to Help You</h2>
+
+                    <p>
+                        Explore our activities or contact us
+                        if you have questions about WellNest.
+                    </p>
+                </section>
+
+                <a href="contact.html" class="btn btn-coral">
+                    Contact Us →
+                </a>
+
+            </section>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <section class="container footer-grid">
+
+            <section class="footer-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-symbol" aria-hidden="true">✿</span>
+                    Well<span>Nest</span>
+                </a>
+
+                <p>Find support. Feel connected. Live well.</p>
+            </section>
+
+            <section class="footer-links">
+                <h3>Explore</h3>
+                <a href="services.html">Our Services</a>
+                <a href="events.html">Community Events</a>
+                <a href="booking.html">Book an Activity</a>
+            </section>
+
+            <section class="footer-links">
+                <h3>Information</h3>
+                <a href="community.html">Our Community</a>
+                <a href="contact.html">Contact Us</a>
+            </section>
+
+        </section>
+
+        <section class="container footer-bottom">
+            <p>© 2026 WellNest Community Wellbeing Hub.</p>
+            <p>Fictional website created for university coursework.</p>
+        </section>
+    </footer>
+
+</body>
+</html>

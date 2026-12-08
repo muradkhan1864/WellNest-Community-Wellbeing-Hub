@@ -1,0 +1,658 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Contact WellNest Community Wellbeing Hub for information about wellbeing services, events and community activities.">
+
+    <title>Contact Us | WellNest</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <section class="container navigation">
+
+            <a href="index.html"
+               class="logo"
+               aria-label="WellNest Home">
+                <span class="logo-symbol" aria-hidden="true">✿</span>
+                Well<span>Nest</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-controls="main-navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="main-navigation"
+                 aria-label="Main navigation">
+
+                <ul class="nav-links">
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="services.html">Services</a></li>
+
+                    <li><a href="events.html">Events</a></li>
+
+                    <li><a href="booking.html">Booking</a></li>
+
+                    <li><a href="community.html">Community</a></li>
+
+                    <li>
+                        <a href="contact.html"
+                           aria-current="page">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <a href="#contact-form" class="header-button">
+                ♡ Get Support
+            </a>
+
+        </section>
+
+    </header>
+
+    <main>
+
+        <!-- CONTACT HERO -->
+        <section class="services-hero">
+
+            <section class="container services-hero-layout">
+
+                <section>
+
+                    <p class="hero-label">
+                        WE ARE HERE TO HELP
+                    </p>
+
+                    <h1>
+                        Get in Touch
+                        <span>With WellNest.</span>
+                    </h1>
+
+                    <p>
+                        Have a question about our wellbeing
+                        services, community activities or
+                        upcoming events? We would love to
+                        hear from you.
+                    </p>
+
+                    <a href="#contact-form"
+                       class="btn btn-coral">
+                        Send a Message ↓
+                    </a>
+
+                </section>
+
+                <section class="services-hero-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85"
+                        alt="Friendly team members working together">
+
+                </section>
+
+            </section>
+
+        </section>
+
+        <!-- CONTACT INTRO -->
+        <section class="booking-intro">
+
+            <section class="container">
+
+                <header class="section-heading">
+
+                    <p class="eyebrow">
+                        HOW CAN WE HELP?
+                    </p>
+
+                    <h2>
+                        We Are Here to Support You
+                    </h2>
+
+                    <p>
+                        Whether you need information about
+                        our services or help with an activity,
+                        WellNest is here to guide you.
+                    </p>
+
+                </header>
+
+                <section class="booking-steps">
+
+                    <article class="booking-step">
+
+                        <span class="booking-step-number"
+                              aria-hidden="true">
+                            ✉
+                        </span>
+
+                        <h3>General Enquiries</h3>
+
+                        <p>
+                            Ask questions about WellNest,
+                            our wellbeing activities and
+                            available community support.
+                        </p>
+
+                    </article>
+
+                    <article class="booking-step">
+
+                        <span class="booking-step-number"
+                              aria-hidden="true">
+                            ♡
+                        </span>
+
+                        <h3>Wellbeing Support</h3>
+
+                        <p>
+                            Explore available wellbeing
+                            services and find activities
+                            that match your interests.
+                        </p>
+
+                    </article>
+
+                    <article class="booking-step">
+
+                        <span class="booking-step-number"
+                              aria-hidden="true">
+                            ✓
+                        </span>
+
+                        <h3>Booking Assistance</h3>
+
+                        <p>
+                            Need help finding or booking
+                            an event? Visit our booking
+                            page to reserve your place.
+                        </p>
+
+                        <a href="booking.html">
+                            View Booking Page →
+                        </a>
+
+                    </article>
+
+                </section>
+
+            </section>
+
+        </section>
+
+        <!-- CONTACT FORM -->
+        <section class="booking-form-section"
+                 id="contact-form">
+
+            <section class="container">
+
+                <header class="section-heading">
+
+                    <p class="eyebrow">
+                        SEND US A MESSAGE
+                    </p>
+
+                    <h2>
+                        We'd Love to Hear From You
+                    </h2>
+
+                    <p>
+                        Complete the form below to prepare
+                        your message.
+                    </p>
+
+                </header>
+
+                <section class="booking-layout">
+
+                    <section class="booking-form-card">
+
+                        <header class="booking-card-heading">
+
+                            <span class="booking-card-icon"
+                                  aria-hidden="true">
+                                ✉
+                            </span>
+
+                            <section>
+
+                                <h3>Contact Form</h3>
+
+                                <p>
+                                    Please complete the
+                                    required fields.
+                                </p>
+
+                            </section>
+
+                        </header>
+
+                        <!--
+                            Demonstration contact form.
+                            Uses the visitor's email app.
+                            No messages are stored in Supabase.
+                        -->
+
+                        <form id="wellnest-contact-form">
+
+                            <section class="booking-field">
+
+                                <label for="contact-name">
+                                    Full Name
+                                    <span aria-hidden="true">*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="contact-name"
+                                    name="name"
+                                    autocomplete="name"
+                                    placeholder="Enter your full name"
+                                    required>
+
+                            </section>
+
+                            <section class="booking-field">
+
+                                <label for="contact-email">
+                                    Email Address
+                                    <span aria-hidden="true">*</span>
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="contact-email"
+                                    name="email"
+                                    autocomplete="email"
+                                    placeholder="Enter your email address"
+                                    required>
+
+                            </section>
+
+                            <section class="booking-field">
+
+                                <label for="contact-subject">
+                                    Enquiry Type
+                                    <span aria-hidden="true">*</span>
+                                </label>
+
+                                <select
+                                    id="contact-subject"
+                                    name="subject"
+                                    required>
+
+                                    <option value="">
+                                        Select an enquiry
+                                    </option>
+
+                                    <option value="General Enquiry">
+                                        General Enquiry
+                                    </option>
+
+                                    <option value="Wellbeing Services">
+                                        Wellbeing Services
+                                    </option>
+
+                                    <option value="Events and Activities">
+                                        Events and Activities
+                                    </option>
+
+                                    <option value="Booking Assistance">
+                                        Booking Assistance
+                                    </option>
+
+                                    <option value="Other">
+                                        Other
+                                    </option>
+
+                                </select>
+
+                            </section>
+
+                            <section class="booking-field">
+
+                                <label for="contact-message">
+                                    Your Message
+                                    <span aria-hidden="true">*</span>
+                                </label>
+
+                                <textarea
+                                    id="contact-message"
+                                    name="message"
+                                    rows="6"
+                                    required
+                                    placeholder="How can we help you?"></textarea>
+
+                            </section>
+
+                            <button
+                                type="submit"
+                                class="btn btn-coral booking-submit">
+                                Prepare Email →
+                            </button>
+
+                            <p class="booking-privacy">
+                                This demonstration form
+                                opens your email application.
+                                It does not send or store
+                                messages automatically.
+                            </p>
+
+                        </form>
+
+                    </section>
+
+                    <!-- CONTACT INFORMATION -->
+                    <aside class="booking-summary-card">
+
+                        <section class="booking-summary-content">
+
+                            <p class="eyebrow">
+                                CONTACT INFORMATION
+                            </p>
+
+                            <h3>
+                                Connect With Our Community
+                            </h3>
+
+                            <p>
+                                WellNest is a fictional
+                                community wellbeing hub
+                                created for university
+                                coursework.
+                            </p>
+
+                            <section class="booking-summary-details">
+
+                                <section>
+                                    <span>Website</span>
+                                    <strong>WellNest Community Hub</strong>
+                                </section>
+
+                                <section>
+                                    <span>Services</span>
+                                    <strong>Mental, Physical and Family Wellbeing</strong>
+                                </section>
+
+                                <section>
+                                    <span>Events</span>
+                                    <strong>Community Activities and Workshops</strong>
+                                </section>
+
+                                <section>
+                                    <span>Bookings</span>
+                                    <strong>Online Booking Available</strong>
+                                </section>
+
+                            </section>
+
+                            <p class="booking-summary-note">
+                                This website is a university
+                                coursework demonstration,
+                                not a real healthcare or
+                                emergency support service.
+                            </p>
+
+                        </section>
+
+                    </aside>
+
+                </section>
+
+            </section>
+
+        </section>
+
+        <!-- FAQ -->
+        <section class="services-section">
+
+            <section class="container">
+
+                <header class="section-heading">
+
+                    <p class="eyebrow">
+                        FREQUENTLY ASKED QUESTIONS
+                    </p>
+
+                    <h2>
+                        Helpful Information
+                    </h2>
+
+                    <p>
+                        Find answers to common questions
+                        about WellNest.
+                    </p>
+
+                </header>
+
+                <section class="service-grid">
+
+                    <article class="service-card">
+
+                        <h3>
+                            How can I book an event?
+                        </h3>
+
+                        <p>
+                            Visit our Events page,
+                            choose an activity and
+                            follow the booking process
+                            to select a date and time.
+                        </p>
+
+                        <a href="events.html">
+                            Explore Events →
+                        </a>
+
+                    </article>
+
+                    <article class="service-card">
+
+                        <h3>
+                            What services are available?
+                        </h3>
+
+                        <p>
+                            WellNest showcases mental
+                            wellbeing, physical wellbeing
+                            and family support activities.
+                        </p>
+
+                        <a href="services.html">
+                            View Services →
+                        </a>
+
+                    </article>
+
+                    <article class="service-card">
+
+                        <h3>
+                            How can I get involved?
+                        </h3>
+
+                        <p>
+                            Explore community events,
+                            discover activities and
+                            learn about opportunities
+                            to connect with others.
+                        </p>
+
+                        <a href="community.html">
+                            Our Community →
+                        </a>
+
+                    </article>
+
+                </section>
+
+            </section>
+
+        </section>
+
+        <!-- SUPPORT CTA -->
+        <section class="support-section">
+
+            <section class="container support-layout">
+
+                <section>
+
+                    <p class="support-label">
+                        FIND YOUR NEXT ACTIVITY
+                    </p>
+
+                    <h2>
+                        Your Wellbeing Journey Starts Here
+                    </h2>
+
+                    <p>
+                        Discover welcoming activities
+                        and connect with your community.
+                    </p>
+
+                </section>
+
+                <a href="booking.html"
+                   class="btn btn-coral">
+                    Book an Activity →
+                </a>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <section class="container footer-grid">
+
+            <section class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    <span class="logo-symbol"
+                          aria-hidden="true">✿</span>
+                    Well<span>Nest</span>
+                </a>
+
+                <p>
+                    Find support. Feel connected. Live well.
+                </p>
+
+            </section>
+
+            <section class="footer-links">
+
+                <h3>Explore</h3>
+
+                <a href="services.html">
+                    Our Services
+                </a>
+
+                <a href="events.html">
+                    Community Events
+                </a>
+
+                <a href="booking.html">
+                    Book an Activity
+                </a>
+
+            </section>
+
+            <section class="footer-links">
+
+                <h3>Information</h3>
+
+                <a href="community.html">
+                    Our Community
+                </a>
+
+                <a href="contact.html">
+                    Contact Us
+                </a>
+
+            </section>
+
+        </section>
+
+        <section class="container footer-bottom">
+
+            <p>
+                © 2026 WellNest Community Wellbeing Hub.
+            </p>
+
+            <p>
+                Fictional website created for university coursework.
+            </p>
+
+        </section>
+
+    </footer>
+
+    <!-- CONTACT FORM SCRIPT -->
+    <script>
+        document.getElementById("wellnest-contact-form")
+            .addEventListener("submit", function (event) {
+
+                event.preventDefault();
+
+                if (!this.reportValidity()) {
+                    return;
+                }
+
+                const name =
+                    document.getElementById("contact-name").value.trim();
+
+                const email =
+                    document.getElementById("contact-email").value.trim();
+
+                const subject =
+                    document.getElementById("contact-subject").value;
+
+                const message =
+                    document.getElementById("contact-message").value.trim();
+
+                // Replace with a real recipient email before use.
+                const recipient = "YOUR-EMAIL@example.com";
+
+                const emailSubject = encodeURIComponent(
+                    "WellNest: " + subject
+                );
+
+                const emailBody = encodeURIComponent(
+                    "Name: " + name + "\n" +
+                    "Email: " + email + "\n\n" +
+                    "Message:\n" + message
+                );
+
+                window.location.href =
+                    "mailto:" + recipient +
+                    "?subject=" + emailSubject +
+                    "&body=" + emailBody;
+            });
+    </script>
+
+</body>
+</html>

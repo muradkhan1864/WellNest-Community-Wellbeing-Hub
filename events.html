@@ -1,0 +1,495 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover community wellbeing events, workshops and activities at WellNest.">
+
+    <title>Community Events | WellNest</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <section class="container navigation">
+
+            <a href="index.html" class="logo" aria-label="WellNest Home">
+                <span class="logo-symbol" aria-hidden="true">✿</span>
+                Well<span>Nest</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-controls="main-navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="main-navigation" aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="events.html" aria-current="page">Events</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="contact.html" class="header-button">
+                ♡ Get Support
+            </a>
+
+        </section>
+    </header>
+
+    <main>
+
+        <!-- EVENTS HERO -->
+        <section class="events-page-hero">
+            <section class="container events-hero-layout">
+
+                <section class="events-hero-text">
+                    <p class="hero-label">CONNECT • PARTICIPATE • THRIVE</p>
+
+                    <h1>
+                        Discover Events.
+                        <span>Make Connections.</span>
+                    </h1>
+
+                    <p>
+                        From relaxing wellbeing workshops to fun
+                        fitness sessions and family activities,
+                        discover something wonderful in your community.
+                    </p>
+
+                    <a href="#events-directory" class="btn btn-coral">
+                        Explore Events ↓
+                    </a>
+                </section>
+
+                <section class="events-hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1527525443983-6e60c75fff46?auto=format&fit=crop&w=1100&q=85"
+                        alt="Community members enjoying a group activity outdoors"
+                    >
+                </section>
+
+            </section>
+        </section>
+
+        <!-- EVENTS INTRO -->
+        <section class="events-welcome">
+            <section class="container">
+
+                <section class="section-heading">
+                    <p class="eyebrow">WHAT'S HAPPENING</p>
+                    <h2>Find Your Next Community Activity</h2>
+                    <p>
+                        Explore our sample events and find an activity
+                        that matches your interests.
+                    </p>
+                </section>
+
+                <section class="events-highlights">
+
+                    <section class="events-highlight">
+                        <span aria-hidden="true">♡</span>
+                        <section>
+                            <h3>Feel Better</h3>
+                            <p>Activities that support your wellbeing.</p>
+                        </section>
+                    </section>
+
+                    <section class="events-highlight">
+                        <span aria-hidden="true">✦</span>
+                        <section>
+                            <h3>Stay Active</h3>
+                            <p>Enjoy movement and healthy activities.</p>
+                        </section>
+                    </section>
+
+                    <section class="events-highlight">
+                        <span aria-hidden="true">✿</span>
+                        <section>
+                            <h3>Meet People</h3>
+                            <p>Make meaningful community connections.</p>
+                        </section>
+                    </section>
+
+                </section>
+
+            </section>
+        </section>
+
+        <!-- EVENTS DIRECTORY -->
+        <section class="events-directory-section" id="events-directory">
+            <section class="container">
+
+                <section class="section-heading">
+                    <p class="eyebrow">EXPLORE ACTIVITIES</p>
+                    <h2>Our Community Events</h2>
+                    <p>Search for an activity or filter by category.</p>
+                </section>
+
+                <!-- SEARCH AND FILTERS -->
+                <section class="events-controls">
+
+                    <label for="event-search">Find an event</label>
+
+                    <input
+                        type="search"
+                        id="event-search"
+                        placeholder="Search yoga, mindfulness, family activities..."
+                    >
+
+                    <section class="event-filter-buttons"
+                         role="group"
+                         aria-label="Filter events by category">
+
+                        <button type="button"
+                                class="event-filter-btn active"
+                                data-event-filter="all"
+                                aria-pressed="true">
+                            All Events
+                        </button>
+
+                        <button type="button"
+                                class="event-filter-btn"
+                                data-event-filter="mental"
+                                aria-pressed="false">
+                            Mental Wellbeing
+                        </button>
+
+                        <button type="button"
+                                class="event-filter-btn"
+                                data-event-filter="fitness"
+                                aria-pressed="false">
+                            Fitness & Health
+                        </button>
+
+                        <button type="button"
+                                class="event-filter-btn"
+                                data-event-filter="family"
+                                aria-pressed="false">
+                            Family & Community
+                        </button>
+
+                    </section>
+
+                    <p id="event-results" role="status" aria-live="polite"></p>
+
+                </section>
+
+                <!-- EVENT CARDS -->
+                <section class="events-card-grid">
+
+                    <!-- EVENT 1 -->
+                    <article class="event-page-card"
+                             data-event-category="mental"
+                             data-keywords="yoga mindfulness relaxation meditation breathing">
+
+                        <section class="event-card-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=85"
+                                alt="People participating in a peaceful yoga session"
+                                loading="lazy"
+                            >
+                            <span class="event-category-badge mental-event-badge">
+                                MENTAL WELLBEING
+                            </span>
+                        </section>
+
+                        <section class="event-card-body">
+                            <h3>Mindfulness & Relaxation Workshop</h3>
+
+                            <p>
+                                Learn simple relaxation techniques
+                                and mindfulness exercises in a
+                                friendly group environment.
+                            </p>
+
+                            <section class="event-meta">
+                                <span>📅 Flexible dates available</span>
+                                <span>🕙 Choose your preferred time</span>
+                                <span>📍 WellNest Community Hub (fictional)</span>
+                            </section>
+
+                            <a href="booking.html?event=mindfulness-workshop"
+                               class="btn btn-green">
+                                Book Now →
+                            </a>
+                        </section>
+                    </article>
+
+                    <!-- EVENT 2 -->
+                    <article class="event-page-card"
+                             data-event-category="fitness"
+                             data-keywords="fitness exercise workout stretching beginner health">
+
+                        <section class="event-card-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=85"
+                                alt="People taking part in a fitness activity"
+                                loading="lazy"
+                            >
+                            <span class="event-category-badge fitness-event-badge">
+                                FITNESS & HEALTH
+                            </span>
+                        </section>
+
+                        <section class="event-card-body">
+                            <h3>Morning Community Fitness</h3>
+
+                            <p>
+                                Start your morning with beginner-friendly
+                                exercises, gentle stretching and
+                                positive energy.
+                            </p>
+
+                            <section class="event-meta">
+                                <span>📅 Flexible dates available</span>
+                                <span>🕙 Choose your preferred time</span>
+                                <span>📍 WellNest Activity Studio (fictional)</span>
+                            </section>
+
+                            <a href="booking.html?event=community-fitness"
+                               class="btn btn-green">
+                                Book Now →
+                            </a>
+                        </section>
+                    </article>
+
+                    <!-- EVENT 3 -->
+                    <article class="event-page-card"
+                             data-event-category="family"
+                             data-keywords="family children kids creative games parenting">
+
+                        <section class="event-card-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=85"
+                                alt="Family spending time together"
+                                loading="lazy"
+                            >
+                            <span class="event-category-badge family-event-badge">
+                                FAMILY & COMMUNITY
+                            </span>
+                        </section>
+
+                        <section class="event-card-body">
+                            <h3>Family Fun & Creative Activities</h3>
+
+                            <p>
+                                Enjoy creative activities,
+                                family games and opportunities
+                                to connect with other families.
+                            </p>
+
+                            <section class="event-meta">
+                                <span>📅 Flexible dates available</span>
+                                <span>🕙 Choose your preferred time</span>
+                                <span>📍 WellNest Family Room (fictional)</span>
+                            </section>
+
+                            <a href="booking.html?event=family-fun"
+                               class="btn btn-green">
+                                Book Now →
+                            </a>
+                        </section>
+                    </article>
+
+                    <!-- EVENT 4 -->
+                    <article class="event-page-card"
+                             data-event-category="mental"
+                             data-keywords="stress self care mental wellbeing relaxation support">
+
+                        <section class="event-card-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=85"
+                                alt="Peaceful outdoor landscape representing relaxation"
+                                loading="lazy"
+                            >
+                            <span class="event-category-badge mental-event-badge">
+                                MENTAL WELLBEING
+                            </span>
+                        </section>
+
+                        <section class="event-card-body">
+                            <h3>Stress Management & Self-Care</h3>
+
+                            <p>
+                                Discover everyday strategies
+                                for managing stress and building
+                                positive self-care habits.
+                            </p>
+
+                            <section class="event-meta">
+                                <span>📅 Flexible dates available</span>
+                                <span>🕙 Choose your preferred time</span>
+                                <span>📍 WellNest Workshop Room (fictional)</span>
+                            </section>
+
+                            <a href="booking.html?event=self-care"
+                               class="btn btn-green">
+                                Book Now →
+                            </a>
+                        </section>
+                    </article>
+
+                    <!-- EVENT 5 -->
+                    <article class="event-page-card"
+                             data-event-category="fitness"
+                             data-keywords="walking outdoor exercise fitness health nature">
+
+                        <section class="event-card-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=85"
+                                alt="People enjoying outdoor exercise"
+                                loading="lazy"
+                            >
+                            <span class="event-category-badge fitness-event-badge">
+                                FITNESS & HEALTH
+                            </span>
+                        </section>
+
+                        <section class="event-card-body">
+                            <h3>Community Walking Group</h3>
+
+                            <p>
+                                Enjoy fresh air, gentle exercise
+                                and friendly conversations
+                                during our community walk.
+                            </p>
+
+                            <section class="event-meta">
+                                <span>📅 Flexible dates available</span>
+                                <span>🕙 Choose your preferred time</span>
+                                <span>📍 WellNest Meeting Point (fictional)</span>
+                            </section>
+
+                            <a href="booking.html?event=walking-group"
+                               class="btn btn-green">
+                                Book Now →
+                            </a>
+                        </section>
+                    </article>
+
+                    <!-- EVENT 6 -->
+                    <article class="event-page-card"
+                             data-event-category="family"
+                             data-keywords="community social friends gathering connection family">
+
+                        <section class="event-card-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=85"
+                                alt="Friends enjoying a social gathering outdoors"
+                                loading="lazy"
+                            >
+                            <span class="event-category-badge family-event-badge">
+                                FAMILY & COMMUNITY
+                            </span>
+                        </section>
+
+                        <section class="event-card-body">
+                            <h3>Community Connection Day</h3>
+
+                            <p>
+                                Meet new people, take part in
+                                social activities and celebrate
+                                the importance of community.
+                            </p>
+
+                            <section class="event-meta">
+                                <span>📅 Flexible dates available</span>
+                                <span>🕙 Choose your preferred time</span>
+                                <span>📍 WellNest Community Hall (fictional)</span>
+                            </section>
+
+                            <a href="booking.html?event=connection-day"
+                               class="btn btn-green">
+                                Book Now →
+                            </a>
+                        </section>
+                    </article>
+
+                </section>
+
+                <p class="events-no-results" id="no-events" hidden>
+                    No events match your search. Try a different keyword or category.
+                </p>
+
+                <p class="events-demo-note">
+                    These activities and venues are fictional examples
+                    created for a university coursework website.
+                    Choose your preferred date and time on the Booking page.
+                    All bookings are subject to availability.
+                </p>
+
+            </section>
+        </section>
+
+        <!-- SUPPORT CTA -->
+        <section class="support-section">
+            <section class="container support-layout">
+
+                <section>
+                    <p class="support-label">JOIN OUR COMMUNITY</p>
+                    <h2>Something for Everyone</h2>
+                    <p>
+                        Have questions about our sample activities?
+                        Explore the community or contact WellNest.
+                    </p>
+                </section>
+
+                <a href="contact.html" class="btn btn-coral">
+                    Contact Us →
+                </a>
+
+            </section>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <section class="container footer-grid">
+
+            <section class="footer-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-symbol" aria-hidden="true">✿</span>
+                    Well<span>Nest</span>
+                </a>
+
+                <p>Find support. Feel connected. Live well.</p>
+            </section>
+
+            <section class="footer-links">
+                <h3>Explore</h3>
+                <a href="services.html">Our Services</a>
+                <a href="events.html">Community Events</a>
+                <a href="booking.html">Book an Activity</a>
+            </section>
+
+            <section class="footer-links">
+                <h3>Information</h3>
+                <a href="community.html">Our Community</a>
+                <a href="contact.html">Contact Us</a>
+            </section>
+
+        </section>
+
+        <section class="container footer-bottom">
+            <p>© 2026 WellNest Community Wellbeing Hub.</p>
+            <p>Fictional website created for university coursework.</p>
+        </section>
+    </footer>
+
+</body>
+</html>
